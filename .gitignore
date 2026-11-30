@@ -1,0 +1,12 @@
+# Entornos virtuales y datos que NO se publican
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+datos/
+outputs/
+*.csv
+*.log
+# Los archivos joblib propios autorizados van en modelos/

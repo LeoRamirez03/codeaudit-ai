@@ -1,0 +1,7 @@
+COPIA A ESTA CARPETA EL MODELO ENTRENADO DE TU LAPTOP:
+modelos/procedencia.joblib
+
+No está incluido en este ZIP. Se creó en tu equipo durante el entrenamiento.
+No subas el dataset CSV. Incluye solo un modelo que hayas entrenado y cuya procedencia conozcas.
+Si no copias el modelo, el módulo de procedencia seguirá Indeterminado.
+Si ocupa más de 25 MiB, la subida web de GitHub no lo aceptará: usar Git LFS o una alternativa autorizada.
